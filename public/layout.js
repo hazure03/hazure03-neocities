@@ -105,7 +105,7 @@ const headerEl = `
                     <p><b>I am feeling...</b><br><a href="https://www.imood.com/users/hazure03"><img src="https://moods.imood.com/display/uname-hazure03/fg-808080/trans-1/imood.gif" alt="The current mood of hazure03 at www.imood.com" border="0""></a></p>
                     <p><b>listening to...</b><br>Chemlab</p>
                     <p><b>watching...</b><br>REPO: The Genetic Opera</p>
-                    <p><b>reading...</b><br>Wings of Fire: The Dragonet Prophecy</p>
+                    <p><b>reading...</b><br>House of Leaves</p>
                     <p><b>playing...</b><br>The Outlast Trials</p>
 
                     <div id="dogperson-clique">
