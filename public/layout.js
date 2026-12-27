@@ -103,9 +103,9 @@ const headerEl = `
 
                     <div class="divider"></div>
                     <p><b>I am feeling...</b><br><a href="https://www.imood.com/users/hazure03"><img src="https://moods.imood.com/display/uname-hazure03/fg-808080/trans-1/imood.gif" alt="The current mood of hazure03 at www.imood.com" border="0""></a></p>
-                    <p><b>listening to...</b><br>Chemlab</p>
+                    <p><b>listening to...</b><br>Chemlab, Pig</p>
                     <p><b>watching...</b><br>REPO: The Genetic Opera</p>
-                    <p><b>reading...</b><br>House of Leaves</p>
+                    <p><b>reading...</b><br>Brave New World</p>
                     <p><b>playing...</b><br>The Outlast Trials</p>
 
                     <div id="dogperson-clique">
@@ -122,16 +122,16 @@ const headerEl = `
                     <li><div class="tt-content">&nbsp;<a href="/home.html">HOME</a><span class="tt-text">Where you began </span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/about.html">ABOUT</a><span class="tt-text">Who am I?</span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/links.html">LINKS</a><span class="tt-text">Where will you go next?</span></div></li>
-                    <li><div class="tt-content">&nbsp;<a href="/index.html">SPLASH<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Where you ACTUALLY began</span></div></li>
+                    <li><div class="tt-content">&nbsp;<a href="/index.html">SPLASH<span style="color:var(--second-text-color);"></span></a><span class="tt-text">Where you ACTUALLY began</span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/credits.html">CREDITS</a><span class="tt-text">Credits</span></div></li>
                 </ul>
 
                 <!--ARTWORK-->
                 <p class="nav-header">ARTWORK</p>
                 <ul class="td-side-list">
-                    <li><div class="tt-content">&nbsp;<a href="/art.html">DIGITAL/TRAD<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">*Mostly* digital drawings</span></div></li>
-                    <li><div class="tt-content">&nbsp;<a href="/fursuits.html">FURSUITS<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Fursuits I've made and / or am working on</span></div></li>
-                    <li><div class="tt-content">&nbsp;<a href="/photography.html">PHOTOGRAPHY<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Photos I've taken</span></div></li>
+                    <li><div class="tt-content">&nbsp;<a href="/art.html" target="_blank">DIGITAL/TRAD<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">*Mostly* digital drawings</span></div></li>
+                    <li><div class="tt-content">&nbsp;<a href="/fursuits.html" target="_blank">FURSUITS<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Fursuits I've made and / or am working on</span></div></li>
+                    <li><div class="tt-content">&nbsp;<a href="/photography.html" target="_blank">PHOTOGRAPHY<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Photos I've taken</span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/TEMP.html" class="link-no-access">COMMISSIONS</a><span class="tt-text">Interested in a custom piece?</span></div></li>
                 </ul>
 
@@ -147,30 +147,36 @@ const headerEl = `
                 <!-- SHRINES -->
                 <p class="nav-header">WEB SHRINES</p>
                 <ul class="td-side-list">
-                  <li><div class="tt-content">&nbsp;<a href="/lelandcoyle.html" target="_blank">SPECIAL_KILLER</a><span class="tt-text"><span style="color:red;">18+</span> | Leland Coyle shrine</span><span class="blinking-text">&nbsp;NEW!</span></div></li>
-                  <li><div class="tt-content">&nbsp;<a href="*" target="_blank" class="link-no-access">###</a><span class="tt-text">TBA</span></div></li>
+                  <li><div class="tt-content">&nbsp;<a href="/lelandcoyle.html" target="_blank">SPECIAL_KILLER<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text"><span style="color:red;">18+</span> | Leland Coyle shrine</span><span class="blinking-text">&nbsp;NEW!</span></div></li>
+                </ul>
+
+                <!-- HOBBIES -->
+                <p class="nav-header">HOBBIES</p>
+                <ul class="td-side-list">
+                  <li><div class="tt-content">&nbsp;<a href="/philately.html">POSTCARDS/STAMPS</a><span class="tt-text">Collection of antique postcards</span><span class="blinking-text">&nbsp;NEW!</span></div></li>
+                  <li><div class="tt-content">&nbsp;<a href="/conventions-home.html" target="_blank">CONVENTIONS<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Latest updates + con history</span></div></li>
                 </ul>
 
                 <!--FUN-->
                 <p class="nav-header">MISC.</p>
                 <ul class="td-side-list">
-                  <li><div class="tt-content">&nbsp;<a href="/conventions-home.html">CONVENTIONS<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Latest updates + con history</span></div></li>
                   <li><div class="tt-content">&nbsp;<a href="/thesleeproom.html" target="_blank">THE_SLEEP_ROOM<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Webring for The Outlast Trials</span></div></li>
                   <li><div class="tt-content">&nbsp;<a href="/dressup.html">DRESS.UP_GAME</a><span class="tt-text">Dress-up my fursona!</span></div></li>
                   <li><div class="tt-content">&nbsp;<a href="/web-collection.html">WEB_COLLECTION</a><span class="tt-text">Collection of cool stuff I find while browsing</span></div></li>
                   <li><div class="tt-content">&nbsp;<a href="/wallpapers.html">WALLPAPERS</a><span class="tt-text">Official wallpapers from various pieces of media</span></div></li>
                   <li><div class="tt-content">&nbsp;<a href="/archive-site.html">SITE_ARCHIVE</a><span class="tt-text">Site-related archive (old layouts, overhaul notes)</span></div></li>
-
                 </ul>
 
                 <!--CONTACT-->
                 <p class="nav-header">CONTACT</p>
                 <ul class="td-side-list">
                     <li><div class="tt-content">&nbsp;<a href="mailto:splutterguttss.info@gmail.com">e_MAIL<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Need something?</span></div></li>
-                    <li><div class="tt-content">&nbsp;<a href="https://hazure03.atabook.org/">GUESTBOOK<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Leave a message!</span></div></li>
+                    <li><div class="tt-content">&nbsp;<a href="https://hazure03.atabook.org/" target="_blank">GUESTBOOK<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Leave a message!</span></div></li>
                     <li><div class="tt-content">&nbsp;TELEGRAM_[@hazure03]</a></div></li>
                     <li><div class="tt-content">&nbsp;DISCORD_[@hazure03]</a></div></li>
                 </ul>
+                <br><br>
+                <p style="color:var(--second-text-color);"><b>NOTE</b>: Links with &crarr; opens a tab in a new window</p>
 
             </td>
             <!--SIDE BOX MENU END-->

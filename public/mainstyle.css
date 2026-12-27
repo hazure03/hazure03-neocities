@@ -19,7 +19,7 @@ MAIN COLORS
     --gradient-2: silver;
     --text-bg: rgba(0, 0, 0, 0.50);
     --tooltip-bg-color: black;
-    --tooltip-text-color: honeydew;
+    --tooltip-text-color: #f0fff0;
     --tooltip-shadow-color: black;
     --home-image: url(/images/gifs/redbiohazard.gif);
     --marquee-gif: url(/images/small-gifs/green-stars.gif);
