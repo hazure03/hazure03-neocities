@@ -97,7 +97,7 @@ const headerEl = `
                 <p class="nav-header">WHO AM I</p>
                 <div id="status-wrapper">
                     <img src="/main-assets/main-images/suit-icon.jpg" align="left" style="height:50px;margin-right:3px;margin-left:3px;"">
-                    <p>Kito, 22mTX, dog lover, horror fan, and multi-media (mostly furry) artist. Destroyer of sweets.</p>
+                    <p>Kito, 23mTX, dog lover, horror fan, and multi-media (mostly furry) artist. Destroyer of sweets.</p>
 
                     <iframe src="clock-frame.html" class="clock" title="clock-iframe"></iframe>
 
@@ -129,7 +129,7 @@ const headerEl = `
                 <!--ARTWORK-->
                 <p class="nav-header">ARTWORK</p>
                 <ul class="td-side-list">
-                    <li><div class="tt-content">&nbsp;<a href="/art.html" target="_blank">DIGITAL/TRAD<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">*Mostly* digital drawings</span></div></li>
+                    <li><div class="tt-content">&nbsp;<a href="/art.html" target="_blank">DIGITAL/TRAD<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">*Mostly* digital drawings</span><span class="blinking-text">&nbsp;NEW!</span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/fursuits.html" target="_blank">FURSUITS<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Fursuits I've made and / or am working on</span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/photography.html" target="_blank">PHOTOGRAPHY<span style="color:var(--second-text-color);">&crarr;</span></a><span class="tt-text">Photos I've taken</span></div></li>
                     <li><div class="tt-content">&nbsp;<a href="/TEMP.html" class="link-no-access">COMMISSIONS</a><span class="tt-text">Interested in a custom piece?</span></div></li>
